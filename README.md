@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Active TorrServer-Flow development and releases (starting with **Flow 1.4.0** / `MatriX.148.Flow-v1.4.0`) now live in [**`gnbk21/TorrServer-Flow`**](https://github.com/gnbk21/TorrServer-Flow) (a direct GitHub fork of `YouROK/TorrServer` keeping the `libtorrent` engine and `TorrServer-LT-*` binary filenames). This archived repository is preserved read-only for historical releases and immutable `v1.2.0` benchmark baseline verification.
+
 # TorrServer-Flow
 
 TorrServer-Flow is a fork of [TorrServer-LT](https://github.com/trinity-aml/TorrServer-LT) focused on streaming torrents from a Windows PC to an Android player over a local network. Its primary use case is direct playback in Just Player, including playback launched through Lampa. It keeps the libtorrent engine, existing media cache and HTTP API, and adds a modern embedded web interface.
